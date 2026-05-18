@@ -37,7 +37,8 @@ El proyecto incluye un dashboard profesional interactivo con 7 módulos:
 EDA → Preprocesamiento → Modelos PD → Evaluación → Scorecard → SHAP
     → LGD Pipeline → LGD Model → EAD → Expected Loss → Monte Carlo
 ```
-
+---
+```
 CreditRiskLab/
 │
 ├── src/                          # Pipeline modular de producción
@@ -75,7 +76,7 @@ CreditRiskLab/
 ├── data/                         # Generado localmente (no incluido)
 ├── outputs/                      # Gráficas generadas
 └── requirements.txt
-
+```
 ---
 
 ## Resultados — Portfolio Test (2017–2018)
