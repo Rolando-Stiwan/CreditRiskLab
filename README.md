@@ -7,7 +7,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rolando_Stiwan_Rodriguez-blue)](https://www.linkedin.com/in/rolando-stiwan-rodriguez/)
 
 **Demo en vivo:** https://creditrisklab.streamlit.app/
-**Repositorio:** https://github.com/Rolando-Stiwan/creditrisk360
 
 ---
 
